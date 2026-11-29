@@ -122,3 +122,4 @@ function coach() {
   hint = 'You have ' + label + '. The dealer shows ' + score(dealer.cards.slice(0, 1)).total +
     '. Hit to draw a card or stand to keep your total.';
   if (current().cards.length === 2 && balance >= current().bet) {
+    hint += ' Double down to match your bet and draw exactly one card.';

@@ -181,3 +181,4 @@ async function playTable() {
 
 async function advance(note) {
   phase = 'table';
+  stage = totalLabel(current());

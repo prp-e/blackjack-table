@@ -243,3 +243,4 @@ get('hit').addEventListener('click', () => {
 get('stand').addEventListener('click', () => {
   if (phase === 'play') advance('You stood with ' + totalLabel(current()).toLowerCase() + '.');
 });
+

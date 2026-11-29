@@ -184,3 +184,4 @@ async function advance(note) {
   stage = totalLabel(current());
   hint = note;
   render();
+  await wait(550);

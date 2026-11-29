@@ -1,6 +1,8 @@
 # Blackjack Table
 
-Open `index.html` in a browser. The game and bundled artwork work offline.
+Play on [GitHub Pages](https://prp-e.github.io/blackjack-table/), or open `index.html` from a local copy.
+
+On iPhone, open the site in Safari and choose Share → Add to Home Screen. On supported desktop and Android browsers, use the browser's install option. The hosted game can run offline after its initial download finishes.
 
 Start with 100 play-money chips. Place a bet before each deal and follow the table coach. Your balance carries across rounds until you reload or restart after running out.
 

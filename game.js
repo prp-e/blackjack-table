@@ -26,3 +26,4 @@ function blackjack(hand) {
 
 function totalLabel(hand) {
   const { total, soft } = score(hand.cards);
+  if (total > 21) return 'Bust with ' + total;

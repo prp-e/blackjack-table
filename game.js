@@ -10,3 +10,4 @@ const startingBalance = 100;
 let balance = startingBalance;
 let deck, dealer, players, handIndex, phase, activeSeat, reveal, stage, hint;
 
+function value(card) {

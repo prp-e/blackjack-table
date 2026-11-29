@@ -188,3 +188,4 @@ async function advance(note) {
   if (handIndex + 1 < players[0].length) {
     handIndex++;
     await startHand();
+    return;

@@ -100,3 +100,4 @@ function render() {
     get('double').disabled = !canAddBet;
     get('split').disabled = !canAddBet || players[0].length > 1 || value(cards[0]) !== value(cards[1]);
   }
+}

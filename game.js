@@ -92,3 +92,4 @@ function render() {
   }).join('');
   get('betting').hidden = phase !== 'bet';
   get('actions').hidden = phase !== 'play';
+  get('next').hidden = phase !== 'result';

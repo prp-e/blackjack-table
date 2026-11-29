@@ -189,3 +189,4 @@ async function advance(note) {
     handIndex++;
     await startHand();
     return;
+  }

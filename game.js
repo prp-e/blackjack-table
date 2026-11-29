@@ -85,3 +85,4 @@ function render() {
   get('hint').textContent = hint;
   get('dealer').classList.toggle('active', activeSeat === 4);
   get('dealer').innerHTML = '<h3>Dealer</h3>' + displayHand(dealer, dealer.cards.length > 0 && !reveal);
+  get('players').innerHTML = players.map((seat, index) => {

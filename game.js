@@ -261,3 +261,4 @@ get('split').addEventListener('click', () => {
   second.cards.push(first.cards.pop());
   first.cards.push(deck.pop());
   second.cards.push(deck.pop());
+  first.split = second.split = true;

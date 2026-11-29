@@ -98,3 +98,4 @@ function render() {
     const { cards, bet } = current();
     const canAddBet = cards.length === 2 && balance >= bet;
     get('double').disabled = !canAddBet;
+    get('split').disabled = !canAddBet || players[0].length > 1 || value(cards[0]) !== value(cards[1]);

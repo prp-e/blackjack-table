@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const cachePrefix = 'blackjack-table:' + scope + ':';
-const cacheName = cachePrefix + 'v3';
+const cacheName = cachePrefix + 'v4';
 const cardFaces = [...'A234567890JQK'].flatMap(rank =>
   [...'CDHS'].map(suit => 'cards/' + rank + suit + '.svg')
 );
@@ -16,7 +16,7 @@ const urls = new Set(files.map(file => new URL(file, scope).href));
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache =>
     cache.addAll([...urls].map(url => new Request(url, { cache: 'reload' })))
-  ));
+  ).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {

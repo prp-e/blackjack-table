@@ -240,3 +240,4 @@ get('hit').addEventListener('click', () => {
   else coach();
 });
 
+get('stand').addEventListener('click', () => {

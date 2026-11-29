@@ -200,3 +200,4 @@ async function startHand() {
       : 'This split hand has 21 and pays as a regular win.');
     return;
   }
+  phase = 'play';

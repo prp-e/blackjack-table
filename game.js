@@ -205,3 +205,4 @@ async function startHand() {
   get('hit').focus();
 }
 
+get('betting').addEventListener('submit', async event => {

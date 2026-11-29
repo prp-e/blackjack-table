@@ -148,3 +148,4 @@ function finishRound() {
   get('next').focus();
 }
 
+async function playTable() {

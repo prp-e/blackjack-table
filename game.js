@@ -53,3 +53,4 @@ function shuffledDeck() {
   return cards;
 }
 
+const hand = (bet = 0) => ({ cards: [], bet, split: false, result: null });

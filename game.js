@@ -50,3 +50,4 @@ function shuffledDeck() {
     const other = Math.floor(Math.random() * (index + 1));
     [cards[index], cards[other]] = [cards[other], cards[index]];
   }
+  return cards;

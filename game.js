@@ -90,3 +90,4 @@ function render() {
     const hands = seat.map((entry, i) => displayHand(entry, false, seat.length > 1 ? 'Hand ' + (i + 1) + ' · ' : ''));
     return '<section class="seat' + active + '"><h3>' + names[index] + '</h3>' + hands.join('') + '</section>';
   }).join('');
+  get('betting').hidden = phase !== 'bet';

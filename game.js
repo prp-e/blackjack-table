@@ -142,3 +142,4 @@ function finishRound() {
   stage = net === 0 && players[0].length > 1 ? 'Broke even · 0 chips' : resultLabel(net);
   const outcomes = players[0].map((entry, index) =>
     (players[0].length > 1 ? 'Hand ' + (index + 1) + ' · ' + resultLabel(entry.result.net) + '. ' : '') +
+    entry.result.reason + '.');

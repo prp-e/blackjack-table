@@ -67,3 +67,4 @@ function cardImage(card) {
   const asset = card + '.svg';
   return '<span class="card ' + ('DH'.includes(suit) ? 'red' : '') + '"><span aria-hidden="true">' + fallback +
     '</span><img src="cards/' + asset + '" alt="' + label + '"></span>';
+}

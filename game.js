@@ -62,3 +62,4 @@ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 function cardImage(card) {
   if (!card) return '<span class="empty-card" aria-hidden="true"></span>';
   const [rank, suit] = card;
+  const label = card === 'back' ? 'Face-down card' : (rankNames[rank] || rank) + ' of ' + suitNames[suit];

@@ -83,3 +83,4 @@ function render() {
   get('balance').textContent = chips(balance);
   get('stage').textContent = stage;
   get('hint').textContent = hint;
+  get('dealer').classList.toggle('active', activeSeat === 4);

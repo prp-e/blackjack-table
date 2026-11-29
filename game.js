@@ -248,3 +248,4 @@ get('double').addEventListener('click', () => {
   if (phase !== 'play' || get('double').disabled) return;
   balance -= current().bet;
   current().bet *= 2;
+  current().cards.push(deck.pop());

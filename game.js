@@ -179,3 +179,4 @@ async function playTable() {
   finishRound();
 }
 
+async function advance(note) {

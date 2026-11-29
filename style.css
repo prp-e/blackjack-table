@@ -59,3 +59,4 @@ button:disabled { opacity: .48; cursor: default; }
 :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 #next { width: 100%; }
 details { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 14px; }
+summary { cursor: pointer; }

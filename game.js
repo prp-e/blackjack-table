@@ -63,3 +63,4 @@ function cardImage(card) {
   if (!card) return '<span class="empty-card" aria-hidden="true"></span>';
   const [rank, suit] = card;
   const label = card === 'back' ? 'Face-down card' : (rankNames[rank] || rank) + ' of ' + suitNames[suit];
+  const fallback = card === 'back' ? '◆' : (rank === '0' ? '10' : rank) + suits[suit];

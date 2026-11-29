@@ -190,3 +190,4 @@ async function advance(note) {
     await startHand();
     return;
   }
+  await playTable();

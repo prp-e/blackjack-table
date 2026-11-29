@@ -60,3 +60,4 @@ button:disabled { opacity: .48; cursor: default; }
 #next { width: 100%; }
 details { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 14px; }
 summary { cursor: pointer; }
+details p { font-size: .9rem; color: var(--muted); margin-top: 10px; }

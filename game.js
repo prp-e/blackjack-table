@@ -45,3 +45,4 @@ function settle(hand, house) {
 }
 
 function shuffledDeck() {
+  const cards = [...ranks].flatMap(rank => Object.keys(suits).map(suit => rank + suit));

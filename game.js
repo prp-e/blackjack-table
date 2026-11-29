@@ -232,3 +232,4 @@ get('betting').addEventListener('submit', async event => {
   await startHand();
 });
 
+get('hit').addEventListener('click', () => {

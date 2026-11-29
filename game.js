@@ -198,3 +198,4 @@ async function startHand() {
     await advance(blackjack(current())
       ? 'An ace and a ten-value card make a natural blackjack. Your hand is complete.'
       : 'This split hand has 21 and pays as a regular win.');
+    return;

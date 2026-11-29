@@ -8,3 +8,4 @@
   --line: #ffffff26;
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }

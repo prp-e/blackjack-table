@@ -61,3 +61,4 @@ const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 function cardImage(card) {
   if (!card) return '<span class="empty-card" aria-hidden="true"></span>';
+  const [rank, suit] = card;

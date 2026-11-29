@@ -47,3 +47,4 @@ function settle(hand, house) {
 function shuffledDeck() {
   const cards = [...ranks].flatMap(rank => Object.keys(suits).map(suit => rank + suit));
   for (let index = cards.length - 1; index > 0; index--) {
+    const other = Math.floor(Math.random() * (index + 1));

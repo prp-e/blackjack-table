@@ -25,3 +25,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
   padding: clamp(12px, 2.8vw, 36px);
   background: radial-gradient(ellipse at 50% 20%, #215d50, #123a34 80%);
   border: 1px solid #7c9b82;
+  border-radius: 36px 36px 76px 76px;

@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const cachePrefix = 'blackjack-table:' + scope + ':';
-const cacheName = cachePrefix + 'v1';
+const cacheName = cachePrefix + 'v2';
 const cardFaces = [...'A234567890JQK'].flatMap(rank =>
   [...'CDHS'].map(suit => 'cards/' + rank + suit + '.svg')
 );

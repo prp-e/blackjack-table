@@ -177,3 +177,4 @@ async function playTable() {
     }
   }
   finishRound();
+}

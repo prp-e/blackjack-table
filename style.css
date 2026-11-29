@@ -96,3 +96,5 @@ footer { margin-top: 18px; flex-wrap: wrap; }
 @media (max-width: 620px) {
   .rules-content { grid-template-columns: minmax(0, 1fr); }
 }
+
+button.main-action { border-color: var(--gold); background: #35483a; font-weight: 700; }

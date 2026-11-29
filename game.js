@@ -137,3 +137,4 @@ function finishRound() {
   for (const seat of players) {
     for (const entry of seat) entry.result = settle(entry, dealer);
   }
+  const net = players[0].reduce((sum, entry) => sum + entry.result.net, 0);

@@ -78,3 +78,4 @@ function displayHand(entry, hidden, number = '') {
   return '<div class="hand"><div class="cards">' + (cards.length ? cards.map(cardImage).join('') : cardImage() + cardImage()) +
     '</div><p>' + number + status + bet + '</p>' + result + '</div>';
 }
+

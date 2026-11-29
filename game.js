@@ -216,3 +216,4 @@ get('betting').addEventListener('submit', async event => {
   deck = shuffledDeck();
   for (let pass = 0; pass < 2; pass++) {
     for (const seat of players) seat[0].cards.push(deck.pop());
+    dealer.cards.push(deck.pop());

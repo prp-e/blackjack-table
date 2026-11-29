@@ -275,3 +275,4 @@ get('next').addEventListener('click', () => {
   if (balance < 1) balance = startingBalance;
   resetRound();
   get('bet').focus();
+});

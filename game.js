@@ -152,3 +152,4 @@ async function playTable() {
   phase = 'table';
   for (let index = 1; index < players.length; index++) {
     const entry = players[index][0];
+    activeSeat = index;

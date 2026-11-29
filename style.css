@@ -10,3 +10,4 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; }
+main { max-width: 1440px; margin: auto; padding: clamp(16px, 4vw, 64px); }

@@ -121,3 +121,4 @@ function coach() {
   stage = players[0].length === 2 ? 'Play hand ' + (handIndex + 1) + ' of 2' : 'Your turn';
   hint = 'You have ' + label + '. The dealer shows ' + score(dealer.cards.slice(0, 1)).total +
     '. Hit to draw a card or stand to keep your total.';
+  if (current().cards.length === 2 && balance >= current().bet) {

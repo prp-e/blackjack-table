@@ -176,3 +176,4 @@ async function playTable() {
       await wait(420);
     }
   }
+  finishRound();

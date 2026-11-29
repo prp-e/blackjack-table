@@ -203,3 +203,4 @@ async function startHand() {
   phase = 'play';
   coach();
   get('hit').focus();
+}

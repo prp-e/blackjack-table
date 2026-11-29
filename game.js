@@ -79,3 +79,4 @@ function displayHand(entry, hidden, number = '') {
     '</div><p>' + number + status + bet + '</p>' + result + '</div>';
 }
 
+function render() {

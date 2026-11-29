@@ -226,3 +226,4 @@ get('betting').addEventListener('submit', async event => {
     render();
     await wait(650);
     finishRound();
+    return;

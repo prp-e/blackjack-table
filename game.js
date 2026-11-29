@@ -15,3 +15,4 @@ function value(card) {
 }
 
 function score(cards) {
+  const low = cards.reduce((sum, card) => sum + value(card), 0);

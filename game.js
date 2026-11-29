@@ -247,3 +247,4 @@ get('stand').addEventListener('click', () => {
 get('double').addEventListener('click', () => {
   if (phase !== 'play' || get('double').disabled) return;
   balance -= current().bet;
+  current().bet *= 2;

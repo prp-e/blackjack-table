@@ -66,3 +66,4 @@ function cardImage(card) {
   const fallback = card === 'back' ? '◆' : (rank === '0' ? '10' : rank) + suits[suit];
   const asset = card + '.svg';
   return '<span class="card ' + ('DH'.includes(suit) ? 'red' : '') + '"><span aria-hidden="true">' + fallback +
+    '</span><img src="cards/' + asset + '" alt="' + label + '"></span>';

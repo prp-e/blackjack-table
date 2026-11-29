@@ -266,3 +266,4 @@ get('split').addEventListener('click', () => {
   if (aces) {
     handIndex = 1;
     advance('Split aces get one new card each. A 21 on either split hand pays as a regular win.');
+    return;

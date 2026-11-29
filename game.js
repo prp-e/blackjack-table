@@ -109,3 +109,4 @@ function resetRound() {
   dealer = hand();
   players = names.map(() => [hand()]);
   handIndex = 0;
+  stage = 'Place your bet';

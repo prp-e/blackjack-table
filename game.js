@@ -91,3 +91,4 @@ function render() {
     return '<section class="seat' + active + '"><h3>' + names[index] + '</h3>' + hands.join('') + '</section>';
   }).join('');
   get('betting').hidden = phase !== 'bet';
+  get('actions').hidden = phase !== 'play';

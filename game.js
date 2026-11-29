@@ -123,3 +123,4 @@ function coach() {
     '. Hit to draw a card or stand to keep your total.';
   if (current().cards.length === 2 && balance >= current().bet) {
     hint += ' Double down to match your bet and draw exactly one card.';
+    if (players[0].length === 1 && value(current().cards[0]) === value(current().cards[1])) {

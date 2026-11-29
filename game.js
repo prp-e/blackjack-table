@@ -223,3 +223,4 @@ get('betting').addEventListener('submit', async event => {
     activeSeat = 4;
     stage = 'Dealer checks for blackjack';
     hint = 'The dealer shows an ace or ten-value card and checks the hole card before anyone acts.';
+    render();

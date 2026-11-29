@@ -44,3 +44,4 @@ function settle(hand, house) {
     : { net: -hand.bet, reason: 'Dealer had the higher total' };
 }
 
+function shuffledDeck() {

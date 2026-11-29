@@ -2,3 +2,4 @@
 
 const get = id => document.getElementById(id);
 const names = ['You', 'Avery', 'Jordan', 'Morgan'];
+const ranks = 'A234567890JQK';

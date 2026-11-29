@@ -277,3 +277,4 @@ get('next').addEventListener('click', () => {
   get('bet').focus();
 });
 
+resetRound();

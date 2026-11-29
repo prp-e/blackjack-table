@@ -51,3 +51,4 @@ function shuffledDeck() {
     [cards[index], cards[other]] = [cards[other], cards[index]];
   }
   return cards;
+}

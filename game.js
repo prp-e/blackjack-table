@@ -169,3 +169,4 @@ async function playTable() {
   hint = 'The dealer reveals the hole card, draws on 16 or less, and stands on all 17s. If all hands have busted or have blackjack, the dealer skips the draw.';
   render();
   await wait(600);
+  if (players.flat().some(entry => score(entry.cards).total <= 21 && !blackjack(entry))) {

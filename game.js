@@ -117,3 +117,4 @@ function resetRound() {
 }
 
 function coach() {
+  const label = totalLabel(current()).toLowerCase();

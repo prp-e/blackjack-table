@@ -147,3 +147,4 @@ function finishRound() {
   render();
   get('next').focus();
 }
+

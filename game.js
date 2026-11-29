@@ -25,3 +25,4 @@ function blackjack(hand) {
 }
 
 function totalLabel(hand) {
+  const { total, soft } = score(hand.cards);

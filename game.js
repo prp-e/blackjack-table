@@ -209,3 +209,4 @@ get('betting').addEventListener('submit', async event => {
   event.preventDefault();
   if (phase !== 'bet') return;
   const bet = Number(get('bet').value);
+  if (!Number.isInteger(bet) || bet < 1 || bet > balance) return;

@@ -183,3 +183,4 @@ async function advance(note) {
   phase = 'table';
   stage = totalLabel(current());
   hint = note;
+  render();

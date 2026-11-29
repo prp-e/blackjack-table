@@ -21,3 +21,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
 .balance span, .balance strong { display: block; white-space: nowrap; }
 .balance span, footer { color: var(--muted); font-size: .875rem; }
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 320px); gap: 20px; align-items: start; }
+.table {

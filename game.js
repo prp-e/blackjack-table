@@ -225,3 +225,4 @@ get('betting').addEventListener('submit', async event => {
     hint = 'The dealer shows an ace or ten-value card and checks the hole card before anyone acts.';
     render();
     await wait(650);
+    finishRound();

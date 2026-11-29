@@ -31,3 +31,4 @@ function totalLabel(hand) {
 }
 
 function settle(hand, house) {
+  const player = score(hand.cards).total;

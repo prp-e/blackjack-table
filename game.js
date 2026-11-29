@@ -29,3 +29,4 @@ function totalLabel(hand) {
   if (total > 21) return 'Bust with ' + total;
   return blackjack(hand) ? 'Blackjack' : (soft ? 'Soft ' : '') + total;
 }
+

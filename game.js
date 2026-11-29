@@ -163,3 +163,4 @@ async function playTable() {
       await wait(380);
     }
   }
+  activeSeat = 4;

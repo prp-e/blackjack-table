@@ -145,3 +145,4 @@ function finishRound() {
     entry.result.reason + '.');
   hint = 'Dealer: ' + totalLabel(dealer) + '. ' + outcomes.join(' ') + ' Your balance is ' + chips(balance) + '.';
   render();
+  get('next').focus();

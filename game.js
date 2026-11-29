@@ -7,6 +7,7 @@ const suits = { C: '♣', D: '♦', H: '♥', S: '♠' };
 const suitNames = { C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades' };
 const rankNames = { A: 'Ace', 0: '10', J: 'Jack', Q: 'Queen', K: 'King' };
 const startingBalance = 100;
+const tableBetLimit = 1000;
 const betPresets = [
   ['bet-five', 5], ['bet-ten', 10], ['bet-twentyfive', 25]
 ];
@@ -127,6 +128,10 @@ function updateBetPresets() {
   }
 }
 
+function availableBetLimit() {
+  return Math.min(tableBetLimit, Math.floor(balance));
+}
+
 function resetRound() {
   phase = 'bet';
   activeSeat = -1;
@@ -136,9 +141,11 @@ function resetRound() {
   handIndex = 0;
   stage = 'Place your bet';
   hint = 'Choose your wager to take the first seat. All four players face the same dealer.';
-  get('bet').max = Math.floor(balance);
-  get('bet').value = Math.min(Number(get('bet').value) || 10, Math.floor(balance));
-  get('bet-limit').textContent = 'Min 1 chip · Max ' + chips(Math.floor(balance));
+  const limit = availableBetLimit();
+  get('bet').max = limit;
+  get('bet').value = Math.min(Number(get('bet').value) || 10, limit);
+  const tableLimitNote = limit < tableBetLimit ? ' · Table limit ' + chips(tableBetLimit) : '';
+  get('bet-limit').textContent = 'Min 1 chip · Max ' + chips(limit) + tableLimitNote;
   updateBetPresets();
   render();
 }
@@ -241,7 +248,7 @@ get('betting').addEventListener('submit', async event => {
   event.preventDefault();
   if (phase !== 'bet') return;
   const bet = Number(get('bet').value);
-  if (!Number.isInteger(bet) || bet < 1 || bet > balance) return;
+  if (!Number.isInteger(bet) || bet < 1 || bet > availableBetLimit()) return;
   balance -= bet;
   players[0][0].bet = bet;
   for (const seat of players.slice(1)) seat[0].bet = 10;

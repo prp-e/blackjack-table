@@ -219,3 +219,4 @@ get('betting').addEventListener('submit', async event => {
     dealer.cards.push(deck.pop());
   }
   if (blackjack(dealer)) {
+    phase = 'table';

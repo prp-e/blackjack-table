@@ -115,3 +115,4 @@ function resetRound() {
   get('bet').value = Math.min(Number(get('bet').value) || 10, Math.floor(balance));
   render();
 }
+

@@ -228,3 +228,4 @@ get('betting').addEventListener('submit', async event => {
     finishRound();
     return;
   }
+  activeSeat = 0;

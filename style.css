@@ -46,3 +46,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
 .card + .card { margin-left: -10px; }
 .empty-card { border: 1px dashed #ffffff60; margin-right: 4px; }
 aside { background: #202a30; border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+aside h2 { font-size: 1.85rem; }

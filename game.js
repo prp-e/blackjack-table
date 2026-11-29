@@ -73,3 +73,4 @@ function displayHand(entry, hidden, number = '') {
   const cards = entry.cards.map((card, index) => hidden && index === 1 ? 'back' : card);
   const total = hidden ? 'Showing ' + score(entry.cards.slice(0, 1)).total : totalLabel(entry);
   const status = entry.cards.length ? total : 'Awaiting deal';
+  const bet = entry.bet ? ' · ' + chips(entry.bet) + ' bet' : '';

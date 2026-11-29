@@ -136,3 +136,4 @@ function finishRound() {
   reveal = true;
   for (const seat of players) {
     for (const entry of seat) entry.result = settle(entry, dealer);
+  }

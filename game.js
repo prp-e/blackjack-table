@@ -107,3 +107,4 @@ function resetRound() {
   activeSeat = -1;
   reveal = false;
   dealer = hand();
+  players = names.map(() => [hand()]);

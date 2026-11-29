@@ -110,3 +110,4 @@ function resetRound() {
   players = names.map(() => [hand()]);
   handIndex = 0;
   stage = 'Place your bet';
+  hint = 'Choose a whole-chip bet before the deal. All four players get two cards and play against the same dealer.';

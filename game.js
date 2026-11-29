@@ -7,6 +7,9 @@ const suits = { C: '♣', D: '♦', H: '♥', S: '♠' };
 const suitNames = { C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades' };
 const rankNames = { A: 'Ace', 0: '10', J: 'Jack', Q: 'Queen', K: 'King' };
 const startingBalance = 100;
+const betPresets = [
+  ['bet-five', 5], ['bet-ten', 10], ['bet-twentyfive', 25]
+];
 let balance = startingBalance;
 let deck, dealer, players, handIndex, phase, activeSeat, reveal, stage, hint;
 
@@ -115,6 +118,15 @@ function render() {
   }
 }
 
+function updateBetPresets() {
+  const selected = Number(get('bet').value);
+  for (const [id, amount] of betPresets) {
+    const button = get(id);
+    button.disabled = amount > balance;
+    button.setAttribute('aria-pressed', String(selected === amount));
+  }
+}
+
 function resetRound() {
   phase = 'bet';
   activeSeat = -1;
@@ -123,9 +135,11 @@ function resetRound() {
   players = names.map(() => [hand()]);
   handIndex = 0;
   stage = 'Place your bet';
-  hint = 'Choose a whole-chip bet before the deal. All four players get two cards and play against the same dealer.';
+  hint = 'Choose your wager to take the first seat. All four players face the same dealer.';
   get('bet').max = Math.floor(balance);
   get('bet').value = Math.min(Number(get('bet').value) || 10, Math.floor(balance));
+  get('bet-limit').textContent = 'Min 1 chip · Max ' + chips(Math.floor(balance));
+  updateBetPresets();
   render();
 }
 
@@ -290,6 +304,14 @@ get('next').addEventListener('click', () => {
   resetRound();
   get('bet').focus();
 });
+
+for (const [id, amount] of betPresets) {
+  get(id).addEventListener('click', () => {
+    get('bet').value = amount;
+    updateBetPresets();
+  });
+}
+get('bet').addEventListener('input', updateBetPresets);
 
 resetRound();
 

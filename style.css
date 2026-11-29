@@ -78,3 +78,8 @@ footer { margin-top: 18px; flex-wrap: wrap; }
   .players .seat { padding: 7px; }
   .felt-rule { font-size: .875rem; }
 }
+
+.field-note { color: var(--muted); font-size: .875rem; }
+.bet-presets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.bet-presets button { border-radius: 22px; font-variant-numeric: tabular-nums; }
+.bet-presets button[aria-pressed="true"] { background: #56462d; border-color: var(--gold); }

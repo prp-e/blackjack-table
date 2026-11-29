@@ -26,7 +26,13 @@
         <section class="seat your-seat" id="your-seat" aria-label="Your hand" hidden></section>
         <form id="betting">
           <label for="bet">Bet in chips</label>
-          <input id="bet" type="number" min="1" max="100" step="1" value="10" required>
+          <input id="bet" type="number" min="1" max="100" step="1" value="10" aria-describedby="bet-limit" required>
+          <p id="bet-limit" class="field-note"></p>
+          <div id="bet-presets" class="bet-presets" role="group" aria-label="Quick bets">
+            <button type="button" id="bet-five" aria-label="Bet 5 chips">5</button>
+            <button type="button" id="bet-ten" aria-label="Bet 10 chips">10</button>
+            <button type="button" id="bet-twentyfive" aria-label="Bet 25 chips">25</button>
+          </div>
           <button class="primary" type="submit">Deal cards</button>
         </form>
         <div id="actions" hidden>

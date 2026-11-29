@@ -154,3 +154,4 @@ async function playTable() {
     const entry = players[index][0];
     activeSeat = index;
     stage = names[index] + '’s turn';
+    hint = 'Players finish one at a time. ' + names[index] + ' hits below 17 and stands on 17 or higher.';

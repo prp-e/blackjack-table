@@ -221,3 +221,4 @@ get('betting').addEventListener('submit', async event => {
   if (blackjack(dealer)) {
     phase = 'table';
     activeSeat = 4;
+    stage = 'Dealer checks for blackjack';

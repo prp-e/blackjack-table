@@ -77,3 +77,4 @@ function displayHand(entry, hidden, number = '') {
   const result = entry.result ? '<p><strong>' + resultLabel(entry.result.net) + '</strong></p>' : '';
   return '<div class="hand"><div class="cards">' + (cards.length ? cards.map(cardImage).join('') : cardImage() + cardImage()) +
     '</div><p>' + number + status + bet + '</p>' + result + '</div>';
+}

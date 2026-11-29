@@ -160,3 +160,4 @@ async function playTable() {
     while (score(entry.cards).total < 17) {
       entry.cards.push(deck.pop());
       render();
+      await wait(380);

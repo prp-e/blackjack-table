@@ -36,3 +36,4 @@ function settle(hand, house) {
   if (player > 21) return { net: -hand.bet, reason: 'Bust' };
   if (blackjack(hand) && blackjack(house)) return { net: 0, reason: 'Both have blackjack' };
   if (blackjack(house)) return { net: -hand.bet, reason: 'Dealer blackjack' };
+  if (blackjack(hand)) return { net: hand.bet * 1.5, reason: 'Blackjack pays 3:2' };

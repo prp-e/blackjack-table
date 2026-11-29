@@ -167,3 +167,4 @@ async function playTable() {
   reveal = true;
   stage = 'Dealer’s turn';
   hint = 'The dealer reveals the hole card, draws on 16 or less, and stands on all 17s. If all hands have busted or have blackjack, the dealer skips the draw.';
+  render();

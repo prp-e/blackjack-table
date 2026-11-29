@@ -165,3 +165,4 @@ async function playTable() {
   }
   activeSeat = 4;
   reveal = true;
+  stage = 'Dealer’s turn';

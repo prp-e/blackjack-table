@@ -105,3 +105,4 @@ function render() {
 function resetRound() {
   phase = 'bet';
   activeSeat = -1;
+  reveal = false;

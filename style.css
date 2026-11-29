@@ -55,3 +55,4 @@ aside p { line-height: 1.5; }
 button, input { border: 1px solid #949e9d; border-radius: 8px; padding: 10px; min-height: 44px; font: inherit; }
 button { background: #29373c; color: inherit; cursor: pointer; }
 button.primary { background: var(--gold); border-color: var(--gold); color: #21180d; font-weight: 700; }
+button:disabled { opacity: .48; cursor: default; }

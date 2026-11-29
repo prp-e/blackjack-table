@@ -220,3 +220,4 @@ get('betting').addEventListener('submit', async event => {
   }
   if (blackjack(dealer)) {
     phase = 'table';
+    activeSeat = 4;

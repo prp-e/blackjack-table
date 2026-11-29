@@ -80,3 +80,4 @@ function displayHand(entry, hidden, number = '') {
 }
 
 function render() {
+  get('balance').textContent = chips(balance);

@@ -30,3 +30,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
 }
 .dealer { max-width: 340px; margin: auto; text-align: center; }
 .felt-rule { color: #e4d5ad; font-family: Georgia, serif; text-align: center; margin: 20px 0; }
+.felt-rule span { margin: 0 8px; }

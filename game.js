@@ -87,3 +87,4 @@ function render() {
   get('dealer').innerHTML = '<h3>Dealer</h3>' + displayHand(dealer, dealer.cards.length > 0 && !reveal);
   get('players').innerHTML = players.map((seat, index) => {
     const active = activeSeat === index ? ' active' : '';
+    const hands = seat.map((entry, i) => displayHand(entry, false, seat.length > 1 ? 'Hand ' + (i + 1) + ' · ' : ''));

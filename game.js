@@ -6,8 +6,8 @@ const ranks = 'A234567890JQK';
 const suits = { C: '♣', D: '♦', H: '♥', S: '♠' };
 const suitNames = { C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades' };
 const rankNames = { A: 'Ace', 0: '10', J: 'Jack', Q: 'Queen', K: 'King' };
-const startingBalance = 100;
 const tableBetLimit = 1000;
+const startingBalance = tableBetLimit;
 const betPresets = [
   ['bet-five', 5], ['bet-ten', 10], ['bet-twentyfive', 25]
 ];
@@ -110,7 +110,7 @@ function render() {
   get('betting').hidden = phase !== 'bet';
   get('actions').hidden = phase !== 'play';
   get('next').hidden = phase !== 'result';
-  get('next').textContent = balance < 1 ? 'Restart with 100 chips' : 'Next round';
+  get('next').textContent = balance < 1 ? 'Restart with ' + chips(startingBalance) : 'Next round';
   if (phase === 'play') {
     const { cards, bet } = current();
     const canAddBet = cards.length === 2 && balance >= bet;

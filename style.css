@@ -11,3 +11,4 @@
 [hidden] { display: none !important; }
 body { margin: 0; }
 main { max-width: 1440px; margin: auto; padding: clamp(16px, 4vw, 64px); }
+header, footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; }

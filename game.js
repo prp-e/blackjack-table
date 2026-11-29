@@ -133,3 +133,4 @@ function coach() {
 function finishRound() {
   phase = 'result';
   activeSeat = -1;
+  reveal = true;

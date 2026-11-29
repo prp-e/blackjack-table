@@ -324,7 +324,24 @@ for (const [id, amount] of betPresets) {
 }
 get('bet').addEventListener('input', updateBetPresets);
 
+function offerMobilePlay() {
+  const desktopPointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+  const dialog = get('phone-dialog');
+  if (!desktopPointer.matches || typeof dialog.showModal !== 'function') return;
+
+  try {
+    if (sessionStorage.getItem('blackjack-mobile-invite')) return;
+    sessionStorage.setItem('blackjack-mobile-invite', 'shown');
+  } catch {
+    // The popup still works when browser storage is unavailable.
+  }
+
+  dialog.addEventListener('close', () => get('bet').focus(), { once: true });
+  dialog.showModal();
+}
+
 resetRound();
+offerMobilePlay();
 
 if (location.protocol !== 'file:' && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(error => {

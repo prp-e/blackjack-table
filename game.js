@@ -255,3 +255,4 @@ get('double').addEventListener('click', () => {
 get('split').addEventListener('click', () => {
   if (phase !== 'play' || get('split').disabled) return;
   const first = current();
+  const second = hand(first.bet);

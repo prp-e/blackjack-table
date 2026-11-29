@@ -59,3 +59,4 @@ const chips = amount => amount.toLocaleString('en', { maximumFractionDigits: 1 }
 const resultLabel = net => net > 0 ? 'Won ' + chips(net) : net < 0 ? 'Lost ' + chips(-net) : 'Push · 0 chips';
 const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
 
+function cardImage(card) {

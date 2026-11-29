@@ -269,3 +269,4 @@ get('split').addEventListener('click', () => {
     return;
   }
   startHand();
+});

@@ -55,3 +55,4 @@ function shuffledDeck() {
 
 const hand = (bet = 0) => ({ cards: [], bet, split: false, result: null });
 const current = () => players[0][handIndex];
+const chips = amount => amount.toLocaleString('en', { maximumFractionDigits: 1 }) + (amount === 1 ? ' chip' : ' chips');

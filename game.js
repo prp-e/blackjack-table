@@ -195,3 +195,4 @@ async function advance(note) {
 
 async function startHand() {
   if (score(current().cards).total === 21) {
+    await advance(blackjack(current())

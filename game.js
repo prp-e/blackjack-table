@@ -116,3 +116,4 @@ function resetRound() {
   render();
 }
 
+function coach() {

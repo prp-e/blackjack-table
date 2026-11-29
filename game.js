@@ -211,3 +211,4 @@ get('betting').addEventListener('submit', async event => {
   const bet = Number(get('bet').value);
   if (!Number.isInteger(bet) || bet < 1 || bet > balance) return;
   balance -= bet;
+  players[0][0].bet = bet;

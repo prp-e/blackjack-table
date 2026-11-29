@@ -174,3 +174,4 @@ async function playTable() {
       dealer.cards.push(deck.pop());
       render();
       await wait(420);
+    }

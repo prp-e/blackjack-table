@@ -150,3 +150,4 @@ function finishRound() {
 
 async function playTable() {
   phase = 'table';
+  for (let index = 1; index < players.length; index++) {

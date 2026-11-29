@@ -9,7 +9,7 @@ const cardFaces = [...'A234567890JQK'].flatMap(rank =>
 const files = [
   './', 'index.html', 'style.css', 'game.js', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
-  'art/felt.webp', 'cards/back.svg', ...cardFaces
+  'art/felt.webp', 'art/rules.webp', 'cards/back.svg', ...cardFaces
 ];
 const urls = new Set(files.map(file => new URL(file, scope).href));
 

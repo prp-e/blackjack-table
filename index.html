@@ -42,12 +42,6 @@
           <button id="split">Split</button>
         </div>
         <button id="next" class="primary" hidden>Next round</button>
-        <details>
-          <summary>Blackjack rules</summary>
-          <p>Each player plays against the dealer. Get closer to 21 than the dealer without going over. Number cards count at face value, face cards count as 10, and an ace counts as 1 or 11.</p>
-          <p><strong>Hit</strong> to draw or <strong>stand</strong> to finish. <strong>Double down</strong> to match your bet and take exactly one more card. <strong>Split</strong> a pair of equal-value cards to make two hands with equal bets. This table allows one split, gives split aces one card each, and allows doubling on other split hands.</p>
-          <p>A two-card ace and ten-value card is blackjack. It pays 3:2 and beats other totals of 21. A regular win pays 1:1. A tie is a push and returns your bet. Going over 21 loses immediately, even if the dealer later busts.</p>
-        </details>
       </aside>
       <section class="table" aria-label="Blackjack table">
         <section class="seat dealer" id="dealer" aria-label="Dealer"></section>
@@ -55,6 +49,29 @@
         <div class="players" id="players" aria-label="Computer players"></div>
       </section>
     </div>
+    <details class="rules">
+      <summary>How to play</summary>
+      <div class="rules-content">
+        <figure>
+          <img src="art/rules.webp" alt="" width="720" height="405" loading="lazy">
+          <figcaption>An ace and a king on the initial deal make blackjack.</figcaption>
+        </figure>
+        <div class="rules-copy">
+          <section>
+            <h3>Get closer to 21</h3>
+            <p>Each player faces the dealer. Number cards count at face value, face cards count as 10, and an ace counts as 1 or 11. A total over 21 is a bust and loses the bet.</p>
+          </section>
+          <section>
+            <h3>Play your hand</h3>
+            <p>Hit to draw or stand to finish. Double down to match your bet and take exactly one card. Split equal-value cards into two hands with equal bets. You can split once. Split aces get one new card each.</p>
+          </section>
+          <section>
+            <h3>Compare with the dealer</h3>
+            <p>The dealer draws below 17 and stands on every 17. A regular win pays 1:1, blackjack pays 3:2, and a tie returns your bet. Blackjack beats a 21 made with extra cards or after a split.</p>
+          </section>
+        </div>
+      </div>
+    </details>
     <footer><span>Play-money chips</span><span>One human · Three computer players · One dealer</span></footer>
   </main>
 </body>

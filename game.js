@@ -263,3 +263,4 @@ get('split').addEventListener('click', () => {
   second.cards.push(deck.pop());
   first.split = second.split = true;
   players[0].push(second);
+  if (aces) {

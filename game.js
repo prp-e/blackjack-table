@@ -127,3 +127,4 @@ function coach() {
       hint += ' You can also split this pair into two hands.';
     }
   }
+  render();

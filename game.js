@@ -131,3 +131,4 @@ function coach() {
 }
 
 function finishRound() {
+  phase = 'result';

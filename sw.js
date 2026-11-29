@@ -2,14 +2,14 @@
 
 const scope = self.registration.scope;
 const cachePrefix = 'blackjack-table:' + scope + ':';
-const cacheName = cachePrefix + 'v4';
+const cacheName = cachePrefix + 'v5';
 const cardFaces = [...'A234567890JQK'].flatMap(rank =>
   [...'CDHS'].map(suit => 'cards/' + rank + suit + '.svg')
 );
 const files = [
   './', 'index.html', 'style.css', 'game.js', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
-  'art/felt.webp', 'art/rules.webp', 'cards/back.svg', ...cardFaces
+  'art/felt.webp', 'art/rules.webp', 'art/dealer-portrait.webp', 'art/play-on-mobile.png', 'cards/back.svg', ...cardFaces
 ];
 const urls = new Set(files.map(file => new URL(file, scope).href));
 

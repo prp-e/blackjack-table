@@ -162,3 +162,4 @@ async function playTable() {
       render();
       await wait(380);
     }
+  }

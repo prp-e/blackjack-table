@@ -26,7 +26,10 @@ h1 span { color: var(--gold); font-size: .45em; margin-inline-start: .45em; vert
 .table {
   grid-area: table;
   padding: clamp(16px, 3vw, 36px);
-  background: radial-gradient(ellipse at 50% 18%, #245e4c, #11382d 85%);
+  background:
+    linear-gradient(#143b2d2b, #09281cc7),
+    url("art/felt.webp") center / cover,
+    #123f30;
   border: 1px solid #ae9461;
   border-radius: 32px 32px 64px 64px;
   box-shadow: inset 0 0 0 6px #102b22, inset 0 0 0 7px #e5c48a46, 0 16px 36px #0004;

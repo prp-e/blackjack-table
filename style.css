@@ -57,3 +57,4 @@ button { background: #29373c; color: inherit; cursor: pointer; }
 button.primary { background: var(--gold); border-color: var(--gold); color: #21180d; font-weight: 700; }
 button:disabled { opacity: .48; cursor: default; }
 :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+#next { width: 100%; }

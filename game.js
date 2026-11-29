@@ -75,3 +75,4 @@ function displayHand(entry, hidden, number = '') {
   const status = entry.cards.length ? total : 'Awaiting deal';
   const bet = entry.bet ? ' · ' + chips(entry.bet) + ' bet' : '';
   const result = entry.result ? '<p><strong>' + resultLabel(entry.result.net) + '</strong></p>' : '';
+  return '<div class="hand"><div class="cards">' + (cards.length ? cards.map(cardImage).join('') : cardImage() + cardImage()) +

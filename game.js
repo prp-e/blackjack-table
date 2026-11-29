@@ -102,3 +102,4 @@ function render() {
   }
 }
 
+function resetRound() {

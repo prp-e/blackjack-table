@@ -201,3 +201,4 @@ async function startHand() {
     return;
   }
   phase = 'play';
+  coach();

@@ -139,3 +139,4 @@ function finishRound() {
   }
   const net = players[0].reduce((sum, entry) => sum + entry.result.net, 0);
   balance += players[0].reduce((sum, entry) => sum + entry.bet + entry.result.net, 0);
+  stage = net === 0 && players[0].length > 1 ? 'Broke even · 0 chips' : resultLabel(net);

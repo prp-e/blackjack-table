@@ -231,3 +231,4 @@ get('betting').addEventListener('submit', async event => {
   activeSeat = 0;
   await startHand();
 });
+

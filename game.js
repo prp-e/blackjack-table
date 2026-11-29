@@ -69,3 +69,4 @@ function cardImage(card) {
     '</span><img src="cards/' + asset + '" alt="' + label + '"></span>';
 }
 
+function displayHand(entry, hidden, number = '') {

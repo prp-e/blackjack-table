@@ -252,3 +252,4 @@ get('double').addEventListener('click', () => {
   advance('You doubled your bet and drew exactly one card. Your hand is complete.');
 });
 
+get('split').addEventListener('click', () => {

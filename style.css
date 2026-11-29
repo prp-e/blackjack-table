@@ -23,3 +23,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 320px); gap: 20px; align-items: start; }
 .table {
   padding: clamp(12px, 2.8vw, 36px);
+  background: radial-gradient(ellipse at 50% 20%, #215d50, #123a34 80%);

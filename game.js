@@ -191,3 +191,4 @@ async function advance(note) {
     return;
   }
   await playTable();
+}

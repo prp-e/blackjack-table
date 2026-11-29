@@ -41,3 +41,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
 .dealer .cards { justify-content: center; }
 .card, .empty-card { width: 42px; aspect-ratio: 5 / 7; border-radius: 4px; }
 .card { display: inline-grid; place-items: center; position: relative; background: #fff9ed; color: #172527; box-shadow: 0 2px 5px #0008; }
+.card.red { color: #9d253b; }

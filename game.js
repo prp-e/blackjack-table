@@ -171,3 +171,4 @@ async function playTable() {
   await wait(600);
   if (players.flat().some(entry => score(entry.cards).total <= 21 && !blackjack(entry))) {
     while (score(dealer.cards).total < 17) {
+      dealer.cards.push(deck.pop());

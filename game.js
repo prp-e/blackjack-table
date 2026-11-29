@@ -21,3 +21,4 @@ function score(cards) {
 }
 
 function blackjack(hand) {
+  return !hand.split && hand.cards.length === 2 && score(hand.cards).total === 21;

@@ -6,3 +6,4 @@ Start with 100 play-money chips. Place a bet before each deal and follow the tab
 
 You play first, followed by Avery, Jordan, Morgan, and the dealer. The three computer players each bet 10 chips and hit below 17. The dealer stands on every 17, including soft 17.
 
+Card artwork comes from [Austin Gabriel's Public Domain Deck](https://github.com/AustinGabriel/Public-Domain-and-CC0-Playing-Cards) under [CC0](cards/LICENSE).

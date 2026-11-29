@@ -235,3 +235,4 @@ get('betting').addEventListener('submit', async event => {
 get('hit').addEventListener('click', () => {
   if (phase !== 'play') return;
   current().cards.push(deck.pop());
+  const { total } = score(current().cards);

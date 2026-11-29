@@ -6,3 +6,4 @@ const ranks = 'A234567890JQK';
 const suits = { C: '♣', D: '♦', H: '♥', S: '♠' };
 const suitNames = { C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades' };
 const rankNames = { A: 'Ace', 0: '10', J: 'Jack', Q: 'Queen', K: 'King' };
+const startingBalance = 100;

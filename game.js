@@ -96,3 +96,4 @@ function render() {
   get('next').textContent = balance < 1 ? 'Restart with 100 chips' : 'Next round';
   if (phase === 'play') {
     const { cards, bet } = current();
+    const canAddBet = cards.length === 2 && balance >= bet;

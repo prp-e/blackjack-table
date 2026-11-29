@@ -134,3 +134,4 @@ function finishRound() {
   phase = 'result';
   activeSeat = -1;
   reveal = true;
+  for (const seat of players) {

@@ -20,3 +20,4 @@ function score(cards) {
   return { total: low + (soft ? 10 : 0), soft };
 }
 
+function blackjack(hand) {

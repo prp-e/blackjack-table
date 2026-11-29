@@ -170,7 +170,11 @@ function finishRound() {
   const outcomes = players[0].map((entry, index) =>
     (players[0].length > 1 ? 'Hand ' + (index + 1) + ' · ' + resultLabel(entry.result.net) + '. ' : '') +
     entry.result.reason + '.');
-  hint = 'Dealer: ' + totalLabel(dealer) + '. ' + outcomes.join(' ') + ' Your balance is ' + chips(balance) + '.';
+  const dealerTotal = score(dealer.cards).total;
+  const dealerSummary = blackjack(dealer) ? 'The dealer has blackjack.' :
+    dealerTotal > 21 ? 'The dealer went over 21 with ' + dealerTotal + '.' :
+      'The dealer finished with ' + totalLabel(dealer).toLowerCase() + '.';
+  hint = dealerSummary + ' ' + outcomes.join(' ');
   render();
   get('next').focus();
 }

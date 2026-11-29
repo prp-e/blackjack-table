@@ -63,3 +63,4 @@ summary { cursor: pointer; }
 details p { font-size: .9rem; color: var(--muted); margin-top: 10px; }
 footer { margin-top: 18px; flex-wrap: wrap; }
 @media (max-width: 850px) {
+  .layout { grid-template-columns: 1fr; }

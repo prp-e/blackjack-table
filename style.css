@@ -51,3 +51,4 @@ aside p { line-height: 1.5; }
 #hint { margin: 8px 0 18px; color: #e7e0d4; }
 #betting, #actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 #betting label, #betting button { grid-column: 1 / -1; }
+#betting input { width: 100%; grid-column: 1 / -1; }

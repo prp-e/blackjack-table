@@ -54,3 +54,4 @@ function shuffledDeck() {
 }
 
 const hand = (bet = 0) => ({ cards: [], bet, split: false, result: null });
+const current = () => players[0][handIndex];

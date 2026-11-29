@@ -18,3 +18,4 @@ h1, h2 { font-family: Georgia, serif; font-weight: normal; }
 h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
 .eyebrow { color: var(--gold); font-size: .875rem; margin-bottom: 8px; }
 .balance { padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; }
+.balance span, .balance strong { display: block; white-space: nowrap; }

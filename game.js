@@ -212,3 +212,4 @@ get('betting').addEventListener('submit', async event => {
   if (!Number.isInteger(bet) || bet < 1 || bet > balance) return;
   balance -= bet;
   players[0][0].bet = bet;
+  for (const seat of players.slice(1)) seat[0].bet = 10;

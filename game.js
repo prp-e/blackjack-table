@@ -97,3 +97,4 @@ function render() {
   if (phase === 'play') {
     const { cards, bet } = current();
     const canAddBet = cards.length === 2 && balance >= bet;
+    get('double').disabled = !canAddBet;

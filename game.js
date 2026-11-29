@@ -251,3 +251,4 @@ get('double').addEventListener('click', () => {
   current().cards.push(deck.pop());
   advance('You doubled your bet and drew exactly one card. Your hand is complete.');
 });
+

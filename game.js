@@ -260,3 +260,4 @@ get('split').addEventListener('click', () => {
   const aces = first.cards[0][0] === 'A';
   second.cards.push(first.cards.pop());
   first.cards.push(deck.pop());
+  second.cards.push(deck.pop());

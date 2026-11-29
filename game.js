@@ -239,3 +239,4 @@ get('hit').addEventListener('click', () => {
   if (total >= 21) advance(total > 21 ? 'You went over 21. This bet is lost, even if the dealer busts.' : 'You reached 21. Your hand is complete.');
   else coach();
 });
+

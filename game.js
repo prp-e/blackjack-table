@@ -42,3 +42,4 @@ function settle(hand, house) {
   return player > bank
     ? { net: hand.bet, reason: 'Beat the dealer' }
     : { net: -hand.bet, reason: 'Dealer had the higher total' };
+}

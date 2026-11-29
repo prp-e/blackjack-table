@@ -34,3 +34,4 @@ function settle(hand, house) {
   const player = score(hand.cards).total;
   const bank = score(house.cards).total;
   if (player > 21) return { net: -hand.bet, reason: 'Bust' };
+  if (blackjack(hand) && blackjack(house)) return { net: 0, reason: 'Both have blackjack' };

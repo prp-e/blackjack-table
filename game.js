@@ -270,3 +270,4 @@ get('split').addEventListener('click', () => {
   }
   startHand();
 });
+

@@ -126,3 +126,4 @@ function coach() {
     if (players[0].length === 1 && value(current().cards[0]) === value(current().cards[1])) {
       hint += ' You can also split this pair into two hands.';
     }
+  }

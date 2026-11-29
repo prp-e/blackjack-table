@@ -4,3 +4,4 @@ const get = id => document.getElementById(id);
 const names = ['You', 'Avery', 'Jordan', 'Morgan'];
 const ranks = 'A234567890JQK';
 const suits = { C: '♣', D: '♦', H: '♥', S: '♠' };
+const suitNames = { C: 'clubs', D: 'diamonds', H: 'hearts', S: 'spades' };

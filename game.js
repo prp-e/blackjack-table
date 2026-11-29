@@ -143,3 +143,4 @@ function finishRound() {
   const outcomes = players[0].map((entry, index) =>
     (players[0].length > 1 ? 'Hand ' + (index + 1) + ' · ' + resultLabel(entry.result.net) + '. ' : '') +
     entry.result.reason + '.');
+  hint = 'Dealer: ' + totalLabel(dealer) + '. ' + outcomes.join(' ') + ' Your balance is ' + chips(balance) + '.';

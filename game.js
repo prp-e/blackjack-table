@@ -149,3 +149,4 @@ function finishRound() {
 }
 
 async function playTable() {
+  phase = 'table';

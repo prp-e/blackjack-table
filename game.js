@@ -185,3 +185,4 @@ async function advance(note) {
   hint = note;
   render();
   await wait(550);
+  if (handIndex + 1 < players[0].length) {

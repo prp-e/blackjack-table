@@ -14,3 +14,4 @@ main { max-width: 1440px; margin: auto; padding: clamp(16px, 4vw, 64px); }
 header, footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 header { margin-bottom: 28px; }
 h1, h2, h3, p { margin: 0; }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; }

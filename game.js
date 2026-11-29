@@ -65,3 +65,4 @@ function cardImage(card) {
   const label = card === 'back' ? 'Face-down card' : (rankNames[rank] || rank) + ' of ' + suitNames[suit];
   const fallback = card === 'back' ? '◆' : (rank === '0' ? '10' : rank) + suits[suit];
   const asset = card + '.svg';
+  return '<span class="card ' + ('DH'.includes(suit) ? 'red' : '') + '"><span aria-hidden="true">' + fallback +

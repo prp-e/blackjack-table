@@ -17,3 +17,4 @@ function value(card) {
 function score(cards) {
   const low = cards.reduce((sum, card) => sum + value(card), 0);
   const soft = low + 10 <= 21 && cards.some(card => card[0] === 'A');
+  return { total: low + (soft ? 10 : 0), soft };

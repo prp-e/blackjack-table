@@ -111,3 +111,4 @@ function resetRound() {
   handIndex = 0;
   stage = 'Place your bet';
   hint = 'Choose a whole-chip bet before the deal. All four players get two cards and play against the same dealer.';
+  get('bet').max = Math.floor(balance);

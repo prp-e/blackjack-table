@@ -13,3 +13,4 @@ let deck, dealer, players, handIndex, phase, activeSeat, reveal, stage, hint;
 function value(card) {
   return card[0] === 'A' ? 1 : Number(card[0]) || 10;
 }
+

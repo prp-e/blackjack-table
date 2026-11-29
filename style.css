@@ -15,3 +15,4 @@ header, footer { display: flex; justify-content: space-between; align-items: cen
 header { margin-bottom: 28px; }
 h1, h2, h3, p { margin: 0; }
 h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }

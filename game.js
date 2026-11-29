@@ -207,3 +207,4 @@ async function startHand() {
 
 get('betting').addEventListener('submit', async event => {
   event.preventDefault();
+  if (phase !== 'bet') return;

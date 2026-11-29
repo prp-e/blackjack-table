@@ -218,3 +218,4 @@ get('betting').addEventListener('submit', async event => {
     for (const seat of players) seat[0].cards.push(deck.pop());
     dealer.cards.push(deck.pop());
   }
+  if (blackjack(dealer)) {

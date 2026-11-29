@@ -27,3 +27,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
   border: 1px solid #7c9b82;
   border-radius: 36px 36px 76px 76px;
   box-shadow: inset 0 0 0 7px #112e2ab0, 0 10px 30px #0004;
+}

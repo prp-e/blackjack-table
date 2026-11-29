@@ -57,7 +57,9 @@ const hand = (bet = 0) => ({ cards: [], bet, split: false, result: null });
 const current = () => players[0][handIndex];
 const chips = amount => amount.toLocaleString('en', { maximumFractionDigits: 1 }) + (amount === 1 ? ' chip' : ' chips');
 const resultLabel = net => net > 0 ? 'Won ' + chips(net) : net < 0 ? 'Lost ' + chips(-net) : 'Push · 0 chips';
-const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+const wait = ms => new Promise(resolve =>
+  setTimeout(resolve, globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 0 : ms)
+);
 
 function cardImage(card) {
   if (!card) return '<span class="empty-card" aria-hidden="true"></span>';
@@ -69,14 +71,16 @@ function cardImage(card) {
     '</span><img src="cards/' + asset + '" alt="' + label + '"></span>';
 }
 
-function displayHand(entry, hidden, number = '') {
+function displayHand(entry, hidden, number = '', active = false) {
   const cards = entry.cards.map((card, index) => hidden && index === 1 ? 'back' : card);
   const total = hidden ? 'Showing ' + score(entry.cards.slice(0, 1)).total : totalLabel(entry);
   const status = entry.cards.length ? total : 'Awaiting deal';
   const bet = entry.bet ? ' · ' + chips(entry.bet) + ' bet' : '';
   const result = entry.result ? '<p><strong>' + resultLabel(entry.result.net) + '</strong></p>' : '';
-  return '<div class="hand"><div class="cards">' + (cards.length ? cards.map(cardImage).join('') : cardImage() + cardImage()) +
-    '</div><p>' + number + status + bet + '</p>' + result + '</div>';
+  const state = active ? ' hand-active' : '';
+  const turn = active ? ' <span class="turn-marker">Playing</span>' : '';
+  return '<div class="hand' + state + '"><div class="cards">' + (cards.length ? cards.map(cardImage).join('') : cardImage() + cardImage()) +
+    '</div><p>' + number + status + bet + turn + '</p>' + result + '</div>';
 }
 
 function render() {
@@ -84,11 +88,20 @@ function render() {
   get('stage').textContent = stage;
   get('hint').textContent = hint;
   get('dealer').classList.toggle('active', activeSeat === 4);
-  get('dealer').innerHTML = '<h3>Dealer</h3>' + displayHand(dealer, dealer.cards.length > 0 && !reveal);
-  get('players').innerHTML = players.map((seat, index) => {
-    const active = activeSeat === index ? ' active' : '';
-    const hands = seat.map((entry, i) => displayHand(entry, false, seat.length > 1 ? 'Hand ' + (i + 1) + ' · ' : ''));
-    return '<section class="seat' + active + '"><h3>' + names[index] + '</h3>' + hands.join('') + '</section>';
+  const dealerTurn = activeSeat === 4 ? ' <span class="turn-marker">Playing</span>' : '';
+  get('dealer').innerHTML = '<h3>Dealer' + dealerTurn + '</h3>' + displayHand(dealer, dealer.cards.length > 0 && !reveal);
+  const ownHands = players[0];
+  const ownSeat = get('your-seat');
+  ownSeat.hidden = phase === 'bet';
+  ownSeat.innerHTML = '<h3>Your hand</h3>' + ownHands.map((entry, index) =>
+    displayHand(entry, false, ownHands.length > 1 ? 'Hand ' + (index + 1) + ' · ' : '',
+      phase === 'play' && handIndex === index)
+  ).join('');
+  get('players').innerHTML = players.slice(1).map(([entry], index) => {
+    const active = activeSeat === index + 1;
+    const title = names[index + 1] + (active ? ' <span class="turn-marker">Playing</span>' : '');
+    return '<section class="seat' + (active ? ' active' : '') + '"><h3>' +
+      title + '</h3>' + displayHand(entry, false) + '</section>';
   }).join('');
   get('betting').hidden = phase !== 'bet';
   get('actions').hidden = phase !== 'play';
@@ -184,6 +197,7 @@ async function advance(note) {
   stage = totalLabel(current());
   hint = note;
   render();
+  get('stage').focus({ preventScroll: true });
   await wait(550);
   if (handIndex + 1 < players[0].length) {
     handIndex++;

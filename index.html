@@ -16,18 +16,14 @@
 <body>
   <main>
     <header>
-      <div><p class="eyebrow">Practice table</p><h1>Blackjack</h1></div>
+      <div><p class="eyebrow">Practice table</p><h1>Blackjack<span aria-hidden="true">♠</span></h1></div>
       <div class="balance"><span>Your balance</span><strong id="balance">100 chips</strong></div>
     </header>
     <div class="layout">
-      <section class="table" aria-label="Blackjack table">
-        <section class="seat dealer" id="dealer" aria-label="Dealer"></section>
-        <p class="felt-rule">Dealer stands on all 17s <span>✦</span> Blackjack pays 3 to 2</p>
-        <div class="players" id="players" aria-label="Players"></div>
-      </section>
-      <aside>
+      <aside class="controls" aria-label="Your seat and controls">
         <p class="eyebrow">Table coach</p>
-        <div role="status" aria-atomic="true"><h2 id="stage">Place your bet</h2><p id="hint"></p></div>
+        <div role="status" aria-atomic="true"><h2 id="stage" tabindex="-1">Place your bet</h2><p id="hint"></p></div>
+        <section class="seat your-seat" id="your-seat" aria-label="Your hand" hidden></section>
         <form id="betting">
           <label for="bet">Bet in chips</label>
           <input id="bet" type="number" min="1" max="100" step="1" value="10" required>
@@ -47,6 +43,11 @@
           <p>A two-card ace and ten-value card is blackjack. It pays 3:2 and beats other totals of 21. A regular win pays 1:1. A tie is a push and returns your bet. Going over 21 loses immediately, even if the dealer later busts.</p>
         </details>
       </aside>
+      <section class="table" aria-label="Blackjack table">
+        <section class="seat dealer" id="dealer" aria-label="Dealer"></section>
+        <p class="felt-rule">Dealer stands on all 17s <span>✦</span> Blackjack pays 3 to 2</p>
+        <div class="players" id="players" aria-label="Computer players"></div>
+      </section>
     </div>
     <footer><span>Play-money chips</span><span>One human · Three computer players · One dealer</span></footer>
   </main>

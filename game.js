@@ -257,3 +257,4 @@ get('split').addEventListener('click', () => {
   const first = current();
   const second = hand(first.bet);
   balance -= first.bet;
+  const aces = first.cards[0][0] === 'A';

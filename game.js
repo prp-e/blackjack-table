@@ -130,3 +130,4 @@ function coach() {
   render();
 }
 
+function finishRound() {

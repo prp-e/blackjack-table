@@ -204,3 +204,4 @@ async function startHand() {
   coach();
   get('hit').focus();
 }
+

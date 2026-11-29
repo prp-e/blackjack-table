@@ -38,3 +38,4 @@ h1 { font-size: clamp(2.75rem, 7vw, 5rem); line-height: 1; }
 .seat p { color: #e5dfd2; margin-top: 4px; font-size: .875rem; }
 .hand + .hand { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 8px; }
 .cards { display: flex; flex-wrap: wrap; align-items: center; min-height: 73px; padding: 8px 0 2px; }
+.dealer .cards { justify-content: center; }

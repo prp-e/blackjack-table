@@ -103,3 +103,4 @@ function render() {
 }
 
 function resetRound() {
+  phase = 'bet';

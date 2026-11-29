@@ -196,3 +196,4 @@ async function advance(note) {
 async function startHand() {
   if (score(current().cards).total === 21) {
     await advance(blackjack(current())
+      ? 'An ace and a ten-value card make a natural blackjack. Your hand is complete.'

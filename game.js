@@ -264,3 +264,4 @@ get('split').addEventListener('click', () => {
   first.split = second.split = true;
   players[0].push(second);
   if (aces) {
+    handIndex = 1;

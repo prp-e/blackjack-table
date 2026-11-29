@@ -30,3 +30,4 @@ function totalLabel(hand) {
   return blackjack(hand) ? 'Blackjack' : (soft ? 'Soft ' : '') + total;
 }
 
+function settle(hand, house) {

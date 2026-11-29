@@ -157,3 +157,4 @@ async function playTable() {
     hint = 'Players finish one at a time. ' + names[index] + ' hits below 17 and stands on 17 or higher.';
     render();
     await wait(450);
+    while (score(entry.cards).total < 17) {

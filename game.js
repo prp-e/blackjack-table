@@ -93,3 +93,4 @@ function render() {
   get('betting').hidden = phase !== 'bet';
   get('actions').hidden = phase !== 'play';
   get('next').hidden = phase !== 'result';
+  get('next').textContent = balance < 1 ? 'Restart with 100 chips' : 'Next round';

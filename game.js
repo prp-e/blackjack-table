@@ -124,3 +124,4 @@ function coach() {
   if (current().cards.length === 2 && balance >= current().bet) {
     hint += ' Double down to match your bet and draw exactly one card.';
     if (players[0].length === 1 && value(current().cards[0]) === value(current().cards[1])) {
+      hint += ' You can also split this pair into two hands.';

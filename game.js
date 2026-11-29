@@ -118,3 +118,4 @@ function resetRound() {
 
 function coach() {
   const label = totalLabel(current()).toLowerCase();
+  stage = players[0].length === 2 ? 'Play hand ' + (handIndex + 1) + ' of 2' : 'Your turn';
